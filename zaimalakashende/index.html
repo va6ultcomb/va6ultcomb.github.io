@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>摩洛哥老奶奶_马拉喀什手工艺织毯长者_撒哈拉传统钩针手艺人</title>
+<meta name="description" content="摩洛哥老奶奶——走近马拉喀什与撒哈拉边缘的织毯长者，聆听她们的钩针手艺、薄荷茶日常与家族传承故事，感受北非手工艺的温柔力量。">
+<meta name="keywords" content="摩洛哥老奶奶,马拉喀什手工艺,织毯长者,撒哈拉钩针,北非传统手艺">
+<meta name="author" content="摩洛哥老奶奶">
+<meta name="theme-color" content="#1f4e5f">
+<link rel="canonical" href="https://example.com/morocco-grandma/">
+<meta property="og:title" content="摩洛哥老奶奶_马拉喀什手工艺织毯长者_撒哈拉传统钩针手艺人">
+<meta property="og:description" content="走近马拉喀什与撒哈拉边缘的织毯长者，聆听她们的钩针手艺、薄荷茶日常与家族传承故事。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "摩洛哥老奶奶",
+      "description": "记录马拉喀什与撒哈拉边缘织毯长者的钩针手艺、薄荷茶日常与家族传承。",
+      "url": "https://example.com/morocco-grandma/"
+    },
+    {
+      "@type": "WebSite",
+      "name": "摩洛哥老奶奶",
+      "url": "https://example.com/morocco-grandma/",
+      "inLanguage": "zh-CN"
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --teal:#1f4e5f;
+    --teal-deep:#143843;
+    --terracotta:#c4633a;
+    --terracotta-soft:#e08a5f;
+    --sand:#f2e5d4;
+    --sand-deep:#e6d3ba;
+    --ink:#22333a;
+    --muted:#5c6f77;
+    --white:#fbf7f0;
+    --shadow:0 10px 30px rgba(20,56,67,.12);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--white);
+    line-height:1.75;
+    font-size:clamp(15px,.4vw + 14px,17px);
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--teal);text-decoration:none;transition:color .25s;}
+  a:hover,a:focus-visible{color:var(--terracotta);}
+  button{font:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+  :focus-visible{outline:3px solid var(--terracotta-soft);outline-offset:2px;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--teal);color:#fff;
+    padding:10px 18px;z-index:200;border-radius:0 0 10px 0;
+  }
+  .skip-link:focus{left:0;}
+
+  /* ===== Header ===== */
+  header.site-head{
+    position:sticky;top:0;z-index:100;
+    background:rgba(251,247,240,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--sand-deep);
+  }
+  .head-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;}
+  .logo{
+    font-size:clamp(18px,1.4vw + 12px,23px);
+    font-weight:800;letter-spacing:2px;color:var(--teal-deep);
+    display:flex;align-items:center;gap:10px;white-space:nowrap;
+  }
+  .logo-mark{
+    width:34px;height:34px;border-radius:50%;
+    background:radial-gradient(circle at 30% 30%,var(--terracotta-soft),var(--terracotta));
+    display:grid;place-items:center;color:#fff;font-size:15px;font-weight:700;
+    box-shadow:0 4px 12px rgba(196,99,58,.35);
+  }
+  nav.main-nav ul{display:flex;gap:6px;list-style:none;flex-wrap:wrap;}
+  nav.main-nav a{
+    display:block;padding:8px 12px;border-radius:9px;font-size:.94rem;color:var(--muted);
+    font-weight:500;transition:background .25s,color .25s;
+  }
+  nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--sand);color:var(--teal-deep);}
+  .nav-toggle{
+    display:none;width:44px;height:44px;border-radius:11px;
+    background:var(--sand);color:var(--teal-deep);font-size:22px;line-height:1;
+    place-items:center;
+  }
+
+  /* ===== Hero ===== */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(150deg,var(--teal-deep),var(--teal) 55%,#2f6d7e);
+    color:#f3ece1;
+    padding:clamp(48px,7vw,92px) 0 clamp(56px,8vw,100px);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -12% -160px auto;width:520px;height:520px;
+    background:radial-gradient(circle,rgba(224,138,95,.32),transparent 65%);
+    border-radius:50%;pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:1;}
+  .hero h1{
+    font-size:clamp(28px,3.4vw,50px);line-height:1.22;letter-spacing:1px;
+    margin-bottom:18px;font-weight:800;
+  }
+  .hero h1 em{font-style:normal;color:var(--terracotta-soft);}
+  .hero .lead{font-size:clamp(15px,1vw,18px);color:#dce9e5;max-width:46ch;margin-bottom:26px;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:13px 26px;border-radius:999px;font-weight:600;font-size:.96rem;
+    transition:transform .25s,box-shadow .25s,background .25s,color .25s;
+  }
+  .btn-primary{background:var(--terracotta);color:#fff;box-shadow:0 8px 22px rgba(196,99,58,.38);}
+  .btn-primary:hover,.btn-primary:focus-visible{background:#ad5230;color:#fff;transform:translateY(-2px);}
+  .btn-ghost{border:1.5px solid rgba(243,236,225,.5);color:#f3ece1;}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(243,236,225,.14);color:#fff;transform:translateY(-2px);}
+  .hero-figure{position:relative;}
+  .hero-figure img{
+    border-radius:26px;box-shadow:0 22px 50px rgba(0,0,0,.35);
+    aspect-ratio:4/5;object-fit:cover;width:100%;
+  }
+  .hero-badge{
+    position:absolute;left:-14px;bottom:22px;
+    background:var(--sand);color:var(--teal-deep);
+    padding:12px 18px;border-radius:14px;font-size:.85rem;font-weight:700;
+    box-shadow:var(--shadow);line-height:1.4;
+  }
+  .hero-badge span{display:block;font-weight:500;font-size:.76rem;color:var(--muted);}
+
+  /* ===== Section base ===== */
+  section{padding:clamp(46px,6vw,84px) 0;}
+  .sec-head{max-width:720px;margin-bottom:clamp(26px,3vw,44px);}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:3px;font-weight:700;
+    color:var(--terracotta);text-transform:uppercase;margin-bottom:10px;
+  }
+  h2{font-size:clamp(23px,2.2vw,34px);line-height:1.3;color:var(--teal-deep);font-weight:800;letter-spacing:.5px;}
+  h3{font-size:clamp(18px,1.3vw,22px);color:var(--teal);font-weight:700;margin-bottom:10px;}
+  .sec-head p{color:var(--muted);margin-top:12px;}
+
+  /* ===== Stats strip ===== */
+  .stats{background:var(--sand);}
+  .stats-grid{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:12px;text-align:center;
+  }
+  .stat{padding:18px 8px;border-right:1px dashed var(--sand-deep);}
+  .stat:last-child{border-right:none;}
+  .stat b{display:block;font-size:clamp(24px,2.6vw,38px);color:var(--terracotta);font-weight:800;line-height:1.2;}
+  .stat span{font-size:.85rem;color:var(--muted);}
+
+  /* ===== Story ===== */
+  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center;}
+  .story-figure img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+  .story-text p{color:var(--muted);margin-bottom:14px;}
+  .story-text p strong{color:var(--teal-deep);}
+  .pullquote{
+    border-left:4px solid var(--terracotta);padding:6px 0 6px 18px;
+    font-size:1.04rem;color:var(--teal-deep);font-weight:600;margin:22px 0;
+  }
+
+  /* ===== Cards grid (craft) ===== */
+  .card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .card{
+    background:#fff;border:1px solid var(--sand-deep);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .3s,box-shadow .3s,border-color .3s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--terracotta-soft);}
+  .card img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+  .card-body{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1;}
+  .card-body p{color:var(--muted);font-size:.93rem;flex:1;}
+  .tag{
+    display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:1px;
+    color:var(--terracotta);background:rgba(196,99,58,.1);
+    padding:3px 10px;border-radius:999px;margin-bottom:10px;align-self:flex-start;
+  }
+  .card-actions{display:flex;align-items:center;gap:14px;margin-top:18px;padding-top:14px;border-top:1px dashed var(--sand-deep);}
+  .icon-btn{
+    display:inline-flex;align-items:center;gap:6px;font-size:.85rem;color:var(--muted);
+    padding:6px 10px;border-radius:9px;transition:background .25s,color .25s,transform .2s;
+  }
+  .icon-btn:hover,.icon-btn:focus-visible{background:var(--sand);color:var(--teal-deep);transform:translateY(-1px);}
+  .icon-btn.liked{color:var(--terracotta);font-weight:700;}
+  .icon-btn.saved{color:var(--teal);font-weight:700;}
+
+  /* ===== Filter tabs ===== */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px;}
+  .chip{
+    padding:9px 20px;border-radius:999px;font-size:.88rem;font-weight:600;
+    background:var(--sand);color:var(--muted);border:1px solid transparent;
+    transition:background .25s,color .25s,border-color .25s;
+  }
+  .chip:hover{background:var(--sand-deep);color:var(--teal-deep);}
+  .chip[aria-pressed="true"]{background:var(--teal);color:#fff;}
+  .note-line{font-size:.88rem;color:var(--muted);margin-top:14px;}
+
+  /* ===== Timeline ===== */
+  .timeline{list-style:none;position:relative;padding-left:28px;}
+  .timeline::before{
+    content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;
+    background:linear-gradient(var(--terracotta-soft),var(--teal));
+    border-radius:2px;
+  }
+  .timeline li{position:relative;padding:0 0 26px 8px;}
+  .timeline li::before{
+    content:"";position:absolute;left:-27px;top:8px;width:14px;height:14px;border-radius:50%;
+    background:var(--white);border:3px solid var(--terracotta);
+  }
+  .timeline b{color:var(--teal-deep);}
+  .timeline span{display:block;color:var(--muted);font-size:.93rem;}
+
+  /* ===== Voice / news ===== */
+  .news-list{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+  .news-item{
+    background:var(--sand);border-radius:var(--radius);padding:22px 24px;
+    border-left:5px solid var(--teal);
+    transition:transform .28s,box-shadow .28s;
+  }
+  .news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+  .news-item time{font-size:.78rem;color:var(--terracotta);font-weight:700;letter-spacing:1px;}
+  .news-item h3{margin:6px 0 8px;font-size:1.05rem;}
+  .news-item p{font-size:.9rem;color:var(--muted);}
+
+  /* ===== Quote band ===== */
+  .quote-band{
+    background:linear-gradient(120deg,var(--teal-deep),#25596a);
+    color:#eaf2ef;text-align:center;
+  }
+  .quote-band blockquote{
+    max-width:820px;margin:0 auto;font-size:clamp(18px,1.9vw,26px);
+    line-height:1.7;font-weight:600;
+  }
+  .quote-band cite{display:block;margin-top:18px;font-size:.9rem;color:var(--terracotta-soft);font-style:normal;font-weight:600;}
+
+  /* ===== FAQ ===== */
+  .faq-list{max-width:860px;margin:0 auto;display:grid;gap:12px;}
+  .faq-item{
+    background:#fff;border:1px solid var(--sand-deep);border-radius:13px;overflow:hidden;
+  }
+  .faq-q{
+    width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;
+    padding:17px 20px;text-align:left;font-weight:700;color:var(--teal-deep);
+    transition:background .25s;
+  }
+  .faq-q:hover{background:var(--sand);}
+  .faq-q .mark{font-size:1.3rem;color:var(--terracotta);transition:transform .3s;flex-shrink:0;}
+  .faq-item.open .faq-q .mark{transform:rotate(45deg);}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;
+    padding:0 20px;color:var(--muted);font-size:.93rem;
+  }
+  .faq-item.open .faq-a{max-height:320px;padding:0 20px 18px;}
+
+  /* ===== CTA / footer ===== */
+  .cta{
+    background:var(--sand);border-radius:26px;padding:clamp(30px,4vw,52px);
+    text-align:center;box-shadow:var(--shadow);
+  }
+  .cta h2{margin-bottom:12px;}
+  .cta p{color:var(--muted);margin-bottom:24px;max-width:52ch;margin-left:auto;margin-right:auto;}
+  footer.site-foot{
+    background:var(--teal-deep);color:#c8d9d6;padding:clamp(36px,5vw,60px) 0 22px;margin-top:clamp(30px,5vw,60px);
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;margin-bottom:30px;}
+  footer .logo{color:#fff;margin-bottom:12px;}
+  footer p{font-size:.88rem;color:#9fb8b6;line-height:1.8;}
+  footer h4{color:#fff;font-size:.98rem;margin-bottom:12px;}
+  footer ul{list-style:none;display:grid;gap:8px;}
+  footer ul a{color:#9fb8b6;font-size:.88rem;}
+  footer ul a:hover,footer ul a:focus-visible{color:var(--terracotta-soft);}
+  .foot-bottom{
+    border-top:1px solid rgba(200,217,214,.16);padding-top:18px;
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.8rem;color:#87a4a2;
+  }
+  .friend-links{display:flex;flex-wrap:wrap;gap:14px;font-size:.78rem;color:#87a4a2;}
+  .friend-links a{color:#87a4a2;}
+
+  /* ===== Toast ===== */
+  .toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+    background:var(--teal-deep);color:#fff;padding:12px 24px;border-radius:999px;
+    font-size:.88rem;box-shadow:0 12px 32px rgba(0,0,0,.28);
+    opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:300;
+    max-width:88vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* ===== Back to top ===== */
+  .to-top{
+    position:fixed;right:20px;bottom:26px;width:46px;height:46px;border-radius:50%;
+    background:var(--terracotta);color:#fff;font-size:20px;display:grid;place-items:center;
+    box-shadow:0 8px 22px rgba(196,99,58,.4);z-index:200;
+    opacity:0;visibility:hidden;transform:translateY(12px);
+    transition:opacity .3s,transform .3s,visibility .3s,background .25s;
+  }
+  .to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+  .to-top:hover{background:#ad5230;}
+
+  /* ===== Responsive ===== */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:34px;}
+    .hero-figure{max-width:460px;margin:0 auto;width:100%;}
+    .card-grid{grid-template-columns:repeat(2,1fr);}
+    .story-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:grid;}
+    nav.main-nav{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:var(--white);border-bottom:1px solid var(--sand-deep);
+      box-shadow:0 16px 30px rgba(20,56,67,.12);padding:10px 4vw 16px;
+    }
+    nav.main-nav.open{display:block;}
+    nav.main-nav ul{flex-direction:column;gap:2px;}
+    nav.main-nav a{padding:12px 14px;font-size:1rem;}
+    .stats-grid{grid-template-columns:1fr 1fr;}
+    .stat:nth-child(2){border-right:none;}
+    .stat:nth-child(1),.stat:nth-child(2){border-bottom:1px dashed var(--sand-deep);}
+    .card-grid{grid-template-columns:1fr;}
+    .news-list{grid-template-columns:1fr;}
+    .hero-badge{left:0;}
+  }
+  @media (max-width:520px){
+    .btn{padding:12px 20px;font-size:.9rem;}
+    .foot-grid{grid-template-columns:1fr;}
+    .timeline{padding-left:22px;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="#top" class="logo" aria-label="摩洛哥老奶奶 首页">
+      <span class="logo-mark" aria-hidden="true">摩</span>摩洛哥老奶奶
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">故事</a></li>
+        <li><a href="#craft">手艺</a></li>
+        <li><a href="#people">人物</a></li>
+        <li><a href="#life">日常</a></li>
+        <li><a href="#news">资讯</a></li>
+        <li><a href="#faq">问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">在马拉喀什的院墙下，<em>摩洛哥老奶奶</em>把一生的手艺织进毛线里</h1>
+        <p class="lead">摩洛哥老奶奶并非一个人，而是一群住在老城与绿洲边缘的年长女性。她们用钩针、羊毛与薄荷茶，把家族的记忆一针一线延续到今天。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#craft">看看她们的手艺 →</a>
+          <a class="btn btn-ghost" href="#story">读她们的故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1548061451-6f6d2b0d3a5e?auto=format&fit=crop&w=900&q=70" alt="一位戴着头巾的摩洛哥老奶奶坐在院落里钩织彩色毛线" width="900" height="1125" loading="eager">
+        <figcaption class="hero-badge">织毯长者<span>马拉喀什 · 手艺仍在继续</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="关于摩洛哥老奶奶的数据速览">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>68</b><span>位记录在册的织毯长者</span></div>
+      <div class="stat"><b>40+</b><span>年钩针与编织经验均值</span></div>
+      <div class="stat"><b>9</b><span>个参与共创的老城手工作坊</span></div>
+      <div class="stat"><b>3</b><span>代同堂传承的家族手艺</span></div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Story · 她们是谁</span>
+        <h2 id="storyTitle">摩洛哥老奶奶：院墙、毛线与一杯不着急的薄荷茶</h2>
+        <p>在马拉喀什老城的窄巷里，午后的阳光斜切过土红色的墙。几位摩洛哥老奶奶搬出矮凳，坐在门廊下开始一天中最安静的时刻。</p>
+      </div>
+      <div class="story-grid">
+        <figure class="story-figure">
+          <img src="https://images.unsplash.com/photo-1539020140153-e479b8c22e70?auto=format&fit=crop&w=900&q=70" alt="摩洛哥老城土红色墙壁下，老奶奶们围坐交流钩针编织" width="900" height="720" loading="lazy">
+        </figure>
+        <div class="story-text">
+          <p><strong>摩洛哥老奶奶</strong>常被误读成一个旅游符号，但真正走近会发现，她们是社区里最稳定的时钟。谁家孩子要嫁人，谁家屋顶该补了，谁家孙子刚学会走路，都逃不过她们的耳朵。</p>
+          <p>她们的手并不快，可织出来的纹样极少出错。手指因为常年握针而微微变形，指尖却很稳。一条披肩从起针到收边，往往要花掉六个下午，中间穿插着煮茶、祷告、招呼邻里和驱赶院墙上晒太阳的猫。</p>
+          <p>对她们而言，钩针不是表演，而是像呼吸一样的存在。年轻人外出工作，老奶奶们便接管了院子与孙辈，也顺手接住了那些快要断掉的手艺线头。</p>
+          <blockquote class="pullquote">“慢慢织，织错了就拆。线可以重来，日子也是。”这是摩洛哥老奶奶们最常挂嘴边的一句话。</blockquote>
+          <p>在撒哈拉边缘的小镇，她们把羊毛染成赭红与靛蓝；在阿特拉斯山脚，她们用粗针勾出厚实的毯子；到了马拉喀什的庭院里，同样的花样又变成轻薄的杯垫与披肩。地域不同，节奏却一致：不赶时间。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Craft · 手艺清单</span>
+        <h2 id="craftTitle">摩洛哥老奶奶手中的六种日常手艺</h2>
+        <p>从钩针到染色，从地毯到茶具套，每一项都带着地域与家族的印记。点击卡片上的按钮，可以为喜欢的手艺留下一个赞或收藏。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按手艺类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="钩针" aria-pressed="false">钩针</button>
+        <button class="chip" data-filter="编织" aria-pressed="false">编织</button>
+        <button class="chip" data-filter="染色" aria-pressed="false">染色</button>
+      </div>
+      <div class="card-grid" id="craftGrid">
+        <article class="card" data-cat="钩针">
+          <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=800&q=70" alt="摩洛哥老奶奶手工钩针编织的彩色圆形杯垫与披肩细节" width="800" height="550" loading="lazy">
+          <div class="card-body">
+            <span class="tag">钩针 · 马拉喀什</span>
+            <h3>钩针披肩</h3>
+            <p>细棉线在指尖绕出扇贝形花边，是老奶奶们给孙女准备的成年礼物。颜色多取陶土红与橄榄绿，与老城墙面呼应。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="num">128</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-copy="钩针披肩｜摩洛哥老奶奶">复制</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="编织">
+          <img src="https://images.unsplash.com/photo-1600166898405-da9535204843?auto=format&fit=crop&w=800&q=70" alt="撒哈拉边缘老奶奶编织的厚实羊毛毯，带有几何纹样" width="800" height="550" loading="lazy">
+          <div class="card-body">
+            <span class="tag">编织 · 撒哈拉边缘</span>
+            <h3>羊毛地毯</h3>
+            <p>用自家羊群剪下的粗羊毛，以几何纹样记录婚嫁、雨水与迁徙。每道边饰都有名字，老奶奶会边织边讲。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="num">96</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-copy="羊毛地毯｜摩洛哥老奶奶">复制</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="染色">
+          <img src="https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=800&q=70" alt="老奶奶在庭院中晾晒染成赭红与靛蓝色的毛线" width="800" height="550" loading="lazy">
+          <div class="card-body">
+            <span class="tag">染色 · 阿特拉斯山脚</span>
+            <h3>植物染线</h3>
+            <p>石榴皮、靛蓝与藏红花熬出天然色。老奶奶用手背试温，凭经验判断染缸何时该添料，从不依赖量杯。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="num">74</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-copy="植物染线｜摩洛哥老奶奶">复制</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="钩针">
+          <img src="https://images.unsplash.com/photo-1584992236310-6edddc08acff?auto=format&fit=crop&w=800&q=70" alt="摩洛哥老奶奶钩织的薄荷茶杯垫与茶壶保温套" width="800" height="550" loading="lazy">
+          <div class="card-body">
+            <span class="tag">钩针 · 日常器物</span>
+            <h3>茶壶套与杯垫</h3>
+            <p>薄荷茶是待客礼数，茶壶套便成了门面。老奶奶用密实的短针保温，边口再钩一圈小花瓣，实用又喜庆。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="num">153</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-copy="茶壶套与杯垫｜摩洛哥老奶奶">复制</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="编织">
+          <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=800&q=70" alt="庭院里晾挂的手工编织篮与粗毛线织物" width="800" height="550" loading="lazy">
+          <div class="card-body">
+            <span class="tag">编织 · 绿洲小镇</span>
+            <h3>棕榈叶编篮</h3>
+            <p>绿洲边的老奶奶把棕榈叶泡软后编成篮子，用来装面包、毛线或集市上买回的香料，一只能用上十年。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="num">61</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-copy="棕榈叶编篮｜摩洛哥老奶奶">复制</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="染色">
+          <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=800&q=70" alt="老奶奶整理染好色的毛线团，色彩沉静温暖" width="800" height="550" loading="lazy">
+          <div class="card-body">
+            <span class="tag">染色 · 家族配方</span>
+            <h3>毛线配色</h3>
+            <p>同一缸染液，因温度与浸泡时长不同而深浅各异。老奶奶们凭眼里的一杆秤，把秋天的颜色配成一整套。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="num">89</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-copy="毛线配色｜摩洛哥老奶奶">复制</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="note-line" id="filterNote" aria-live="polite">正在展示全部 6 项手艺。</p>
+    </div>
+  </section>
+
+  <section id="people" aria-labelledby="peopleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">People · 人物剪影</span>
+        <h2 id="peopleTitle">三位摩洛哥老奶奶的手艺时间线</h2>
+        <p>她们的名字在老城巷子里被一遍遍叫起。时间在她们的手上，被拆成了一针一线的刻度。</p>
+      </div>
+      <div class="story-grid">
+        <div class="story-text">
+          <h3>法蒂玛 · 七十三岁 · 马拉喀什</h3>
+          <ol class="timeline">
+            <li><b>十二岁</b><span>跟着母亲学起针，第一件作品是一条歪斜的杯垫。</span></li>
+            <li><b>三十岁</b><span>开始为邻里准备婚嫁用的披肩，花样由婆家代代口传。</span></li>
+            <li><b>五十五岁</b><span>在庭院里带出第一批年轻学徒，其中两位如今已开起自己的小铺。</span></li>
+            <li><b>七十三岁</b><span>仍每天织两小时，说手停下来就会忘掉花样。</span></li>
+          </ol>
+        </div>
+        <figure class="story-figure">
+          <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=900&q=70" alt="一位年长的摩洛哥女性在庭院中专注地整理彩色毛线" width="900" height="720" loading="lazy">
+        </figure>
+      </div>
+      <div class="news-list" style="margin-top:28px;">
+        <article class="news-item">
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>哈比芭与撒哈拉的雨季纹样</h3>
+          <p>来自撒哈拉边缘的哈比芭老奶奶，把今年罕见的早雨织进了地毯边饰。她说雨水纹样上一次出现，还是十二年前。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-30">2026年10月30日</time>
+          <h3>阿伊莎的染缸与九种红</h3>
+          <p>阿特拉斯山脚的阿伊莎老奶奶整理出九种赭红色阶，全部来自石榴皮与当地土壤，被年轻学徒整理成了配色手记。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-band" aria-label="摩洛哥老奶奶手艺人语录">
+    <div class="wrap">
+      <blockquote>“我们织的不是毯子，是让远行的人记得回家的路。”</blockquote>
+      <cite>—— 马拉喀什织毯长者 法蒂玛</cite>
+    </div>
+  </section>
+
+  <section id="life" aria-labelledby="lifeTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Life · 一日节奏</span>
+        <h2 id="lifeTitle">摩洛哥老奶奶的一天，从薄荷茶开始</h2>
+        <p>她们的生活节奏与游客想象中的异域风情无关，更像一套被反复验证过的日常秩序。</p>
+      </div>
+      <div class="story-grid">
+        <figure class="story-figure">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=900&q=70" alt="摩洛哥老奶奶在庭院小桌上倒薄荷茶，旁边放着钩针与毛线" width="900" height="720" loading="lazy">
+        </figure>
+        <div class="story-text">
+          <p><strong>清晨六点</strong>，院子还凉着。老奶奶先烧水，抓一把新鲜薄荷，茶汤倒得高高的，泡沫才算合格。孙子起床前，她已经把线团理好。</p>
+          <p><strong>上午</strong>，家务与织活交替进行。面团发酵的间隙，她钩三圈花边；锅在火上，她换一根粗针继续。</p>
+          <p><strong>午后</strong>，邻居陆续搬凳子来。这是整条巷子最热闹的时段，话题从菜价到婚礼，手上的针却很少停。</p>
+          <p><strong>傍晚</strong>，光线变暗，她把作品摊在桌上端详，拆掉不满意的两行，然后收进木箱。明天再继续。</p>
+          <p>这样的日子看似重复，却让摩洛哥老奶奶们的手艺始终有温度。她们不追求产量，也不急着把作品卖给谁。手艺先属于家人，其次才属于市场。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">News · 手工艺资讯</span>
+        <h2 id="newsTitle">关于摩洛哥老奶奶与手工艺的近况</h2>
+        <p>来自老城工作坊、绿洲合作社与学徒们的最新消息。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-11-26">2026年11月26日</time>
+          <h3>老城工作坊开放日，长者们现场示范钩针</h3>
+          <p>马拉喀什两处院落工作坊本月开放预约，摩洛哥老奶奶将轮流示范起针与收边，观众可近距离观察纹样成形。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-09">2026年11月9日</time>
+          <h3>学徒计划新增九位年轻女性</h3>
+          <p>由织毯长者们带领的学徒计划迎来新一批成员，课程从辨羊毛开始，第一学期只学一种基础花样。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-22">2026年10月22日</time>
+          <h3>天然染色笔记整理完成</h3>
+          <p>阿特拉斯山脚的几位老奶奶与学徒共同整理了植物染配方，记录温度、时长与色阶变化，用于后续教学。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-05">2026年10月5日</time>
+          <h3>绿洲合作社的棕榈编篮订单增加</h3>
+          <p>绿洲小镇的编篮手艺因耐用与可修补特性受到关注，合作社表示仍坚持手工节奏，不扩大单日产量。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto;">
+        <span class="eyebrow">FAQ · 常见问答</span>
+        <h2 id="faqTitle">关于摩洛哥老奶奶的常见问题</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“摩洛哥老奶奶”是一个具体的人吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不是。它是一群生活在马拉喀什、阿特拉斯山脚与撒哈拉边缘的年长女性手艺人，以钩针、编织与染色为共同特征，被社区与访客这样亲切称呼。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">她们的作品可以在哪里看到？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>部分作品陈列在老城院落工作坊与绿洲合作社内，也可在开放日现场观摩制作过程。手工作品产量有限，通常需要提前了解是否可预约参观。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">年轻学徒多吗，手艺会断吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>学徒数量在缓慢增长。摩洛哥老奶奶们对教学很谨慎，强调先学辨线与起针，不急着出成品。她们认为节奏比数量更重要。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何尊重她们的生活与劳动？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>拍摄前先征得同意，不打断正在进行的织活，不把价格当成唯一话题。把她们当作手艺人而非布景，是最基本的尊重。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天然染色与化学染色有什么区别？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>老奶奶们使用石榴皮、靛蓝与藏红花等材料，颜色会随时间温和变化，每批略有差异。这正是她们判断手艺是否自然的标准之一。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="joinTitle">一起守护摩洛哥老奶奶的手艺</h2>
+        <p>关注织毯长者的日常，了解她们的钩针、染色与家族传承。每一次耐心的注视，都是对手艺延续的支持。</p>
+        <div class="hero-actions" style="justify-content:center;">
+          <a class="btn btn-primary" href="#craft">浏览手艺清单</a>
+          <button class="btn btn-ghost" style="border-color:var(--teal);color:var(--teal);" id="shareBtn">分享这个页面</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo"><span class="logo-mark" aria-hidden="true">摩</span>摩洛哥老奶奶</div>
+        <p>记录马拉喀什与撒哈拉边缘织毯长者的钩针手艺、薄荷茶日常与家族传承，让北非手工艺的温度被更多耐心的人看见。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#story">她们的故事</a></li>
+          <li><a href="#craft">手艺清单</a></li>
+          <li><a href="#people">人物剪影</a></li>
+          <li><a href="#life">一日节奏</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li><a href="#top">摩洛哥老奶奶</a></li>
+          <li><a href="#craft">马拉喀什手工艺</a></li>
+          <li><a href="#people">织毯长者</a></li>
+          <li><a href="#craft">撒哈拉钩针</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 摩洛哥老奶奶 · 手工艺记录计划</span>
+      <div class="friend-links">
+        <a href="#news">手工艺资讯</a>
+        <a href="#faq">常见问答</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(open));
+    navToggle.textContent = open ? '✕' : '☰';
+    navToggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        numEl.textContent = String(n - 1);
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        btn.firstChild.nodeValue = '♡ ';
+        showToast('已取消点赞');
+      }else{
+        numEl.textContent = String(n + 1);
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        btn.firstChild.nodeValue = '♥ ';
+        showToast('已点赞，感谢支持这门手艺');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  function copyText(text, done){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done).catch(function(){ done(); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta);
+      done();
+    }
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || document.title;
+      copyText(text + ' · ' + location.href, function(){
+        showToast('已复制作品信息与链接');
+      });
+    });
+  });
+
+  /* ---------- 分享 ---------- */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var data = {
+        title: document.title,
+        text: '摩洛哥老奶奶：马拉喀什与撒哈拉边缘的织毯长者故事',
+        url: location.href
+      };
+      if(navigator.share){
+        navigator.share(data).catch(function(){});
+      }else{
+        copyText(data.text + ' ' + data.url, function(){
+          showToast('链接已复制，可粘贴分享给朋友');
+        });
+      }
+    });
+  }
+
+  /* ---------- 手艺筛选 ---------- */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#craftGrid .card');
+  var filterNote = document.getElementById('filterNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      filterNote.textContent = f === 'all'
+        ? '正在展示全部 ' + shown + ' 项手艺。'
+        : '已筛选「' + f + '」类手艺，共 ' + shown + ' 项。';
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+  </html>
